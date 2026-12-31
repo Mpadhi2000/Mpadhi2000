@@ -1,128 +1,164 @@
+<div align="center">
+  <img src="https://github.com/Mpadhi2000.png" width="130" height="130" alt="Mayank Padhi" style="border-radius: 50%;" />
+  <h1>👋 Hi, I'm Mayank Padhi</h1>
+  <h3>AI-Powered Full Stack Developer</h3>
+
+  <a href="https://github.com/DenverCoder1/readme-typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=6EE7B7&center=true&vCenter=true&width=640&lines=AI-Powered+Full+Stack+Developer;MERN+Stack+%7C+React+%2F+Next.js+%7C+WordPress;Node.js+%2F+Express+%7C+AWS+%2F+Docker;Building+Scalable+%26+Cloud-Ready+Products" alt="Animated typing intro" />
+  </a>
+</div>
+
+<p align="center">
+  <a href="mailto:mayankpadhi91@gmail.com"><img src="https://img.shields.io/badge/Email-mayankpadhi91%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/mayank-padhi/"><img src="https://img.shields.io/badge/LinkedIn-mayank--padhi-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://mayankpadhi.in/"><img src="https://img.shields.io/badge/Portfolio-mayankpadhi.in-14B8A6?style=for-the-badge&logo=globe&logoColor=white" alt="Portfolio" /></a>&nbsp;
+  <a href="https://github.com/Mpadhi2000"><img src="https://img.shields.io/badge/GitHub-Mpadhi2000-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</p>
+
+---
+
+## 🙋 About Me
+
+> I build scalable full-stack web applications, WordPress solutions, AI-powered software, and cloud-ready products with a focus on clean code, performance, and maintainability.
+
+- 💼 **4+ years** of professional experience building enterprise web applications
+- ⚛️ Deep expertise in **React, Next.js, Node.js, Express.js** and the **MERN stack**
+- 🛒 **WordPress & WooCommerce** — custom themes, plugins, and performance tuning
+- 🌐 **REST API** design, **performance optimization**, and server & deployment work
+- 🤖 Building **AI-integrated applications** with Agents, RAG, LangChain & LangGraph
+- ☁️ Cloud-native deployment using **AWS & Docker**
+- 👥 Team collaboration, code reviews, and technical leadership
+
+## 🔭 Currently Working On
+
+- 🧠 **AI Agents & RAG** — LangChain / LangGraph pipelines and agentic automation
+- ⚛️ Production-grade **Next.js & MERN** applications
+- ☁️ **AWS + Docker** deployments and CI/CD automation
+- 🛒 High-performance **WordPress / WooCommerce** builds
+- 🔁 Automating workflows and exploring GenAI product ideas
+
+## 🛠️ Tech Stack
+
+### 🌐 Frontend
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+### ⚙️ Backend
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-00A3E0?style=for-the-badge)
+
+### 🗄️ Database
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+### ☁️ Cloud / DevOps
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=FF9900)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+### 🛒 CMS
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+
+### 🤖 AI / GenAI
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![LangGraph](https://img.shields.io/badge/LangGraph-2F2F2F?style=for-the-badge&logo=langgraph&logoColor=white)
+![RAG](https://img.shields.io/badge/RAG_Pipelines-6EE7B7?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+### 🧰 Tools
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![npm](https://img.shields.io/badge/npm-CB3837?style=for-the-badge&logo=npm&logoColor=white)
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mpadhi2000&theme=github_dark" alt="Mayank's GitHub stats" />
+</p>
+
+## 🌐 Top Languages
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mpadhi2000&theme=github_dark" alt="Top languages" />
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=Mpadhi2000&theme=github-dark&hide_border=true" alt="GitHub streak" />
+</p>
+
+## 🏆 GitHub Trophies
+
+<!-- 🏆 Auto-generated weekly by the trophy.yml workflow and served from this repository. -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Mpadhi2000/Mpadhi2000/main/assets/github-profile-trophy.svg" alt="GitHub trophies" />
+</p>
+
+## 🌱 Activity Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mpadhi2000&bg_color=0d1117&color=6EE7B7&line=6EE7B7&point=ffffff&area=true&hide_border=true" alt="GitHub activity graph" />
+</p>
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mpadhi2000&theme=github_dark" alt="Contribution graph" />
+</p>
+
+<!-- 🐍 Generated daily by the snake.yml GitHub Action (Platane/snk) and served from the output branch. -->
 <picture>
-  <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
-  <img src="assets/hero.svg" width="100%" alt="Mayank Padhi, full-stack software engineer building SaaS and AI products. Career timeline: Web Developer at Codeworkss from January 2022, Sr. Web and Platform Developer at Nexsales, Senior Web Developer at Savit Interactive, and now Software Engineer at EnFuse Solutions.">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Mpadhi2000/Mpadhi2000/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Mpadhi2000/Mpadhi2000/output/github-contribution-grid-snake.svg" />
+  <img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Mpadhi2000/Mpadhi2000/output/github-contribution-grid-snake.svg" />
 </picture>
 
-I'm a full-stack software engineer in Mumbai with nearly five years of professional experience. I started with WordPress and web platforms, moved into APIs and backend work, and now build SaaS and AI features at EnFuse Solutions.
+## 🎓 Certifications
 
-**[Read my résumé](https://mayankpadhi.in/Mayank_Padhi_Resume.pdf)** | **[Visit my portfolio](https://mayankpadhi.in/)** | **[LinkedIn](https://www.linkedin.com/in/mayank-padhi/)** | **[Email me](mailto:mayankpadhi91@gmail.com)**
+- 🧠 **AI Foundations**
+- 🧠 **Applied AI Foundations**
+- 🤖 **Agents and Workflows**
+- 💻 **The Complete Full-Stack Web Development Bootcamp**
+- 🚀 **PESTO Fellowship** — Full Stack Development & Product Engineering
 
-## What are you hiring for?
+## 🏫 Education
 
-Pick one to see the most relevant work.
+- 🎓 **MBA** — Information Technology Management & Marketing
+- 🎓 **BSc** — Information Technology
 
-<details>
-<summary><b>A full-stack engineer</b></summary>
+## 📬 Let's Connect
 
-- At EnFuse Solutions I work on full-stack SaaS, including Proctifai, an online exam proctoring platform.
-- Vanisutra, below, is my own app from screen to database: Next.js, FastAPI, PostgreSQL and Docker.
-- I've built REST APIs with JWT login and role-based access control in several jobs.
+- 📍 **Mumbai, Maharashtra, India**
+- 📧 [mayankpadhi91@gmail.com](mailto:mayankpadhi91@gmail.com)
+- 💼 [LinkedIn — mayank-padhi](https://www.linkedin.com/in/mayank-padhi/)
+- 🌐 [Portfolio — mayankpadhi.in](https://mayankpadhi.in/)
 
-**[Email me about a full-stack role](mailto:mayankpadhi91@gmail.com?subject=Full-stack%20role)**
+## ⚡ Fun Fact
 
-</details>
+> 💡 *"When I'm not shipping scalable products, I'm exploring AI agents, RAG pipelines, and finding new ways to automate everything around me."*
 
-<details>
-<summary><b>An AI engineer</b></summary>
+---
 
-- Vanisutra searches about 36,000 book passages by meaning and by words, then checks the AI's citations before showing its answer.
-- SudoClip works with several AI services, and moves to the next one if the first fails.
-- My VS Code extension brings other models into GitHub Copilot Chat, with streaming and tool calling.
-
-**[Email me about an AI role](mailto:mayankpadhi91@gmail.com?subject=AI%20engineering%20role)**
-
-</details>
-
-<details>
-<summary><b>A web platform or WordPress developer</b></summary>
-
-- I've managed and improved more than 150 websites.
-- I delivered a complete online store, Vapes Vault, in 15 days.
-- I build custom WordPress and WooCommerce themes and plugins, and tune sites for speed and security.
-
-**[Email me about a web role](mailto:mayankpadhi91@gmail.com?subject=Web%20developer%20role)**
-
-</details>
-
-## Experience
-
-<details open>
-<summary><b>Software Engineer, Full-Stack & AI Systems</b> at EnFuse Solutions, Mar 2026 to now</summary>
-
-- Build full-stack SaaS products, including Proctifai, with React, Node.js, Python and PostgreSQL.
-- Design AI features that use agents, document search and tool calling.
-- Handle deployment with Docker, Linux servers and CI/CD.
-
-</details>
-
-<details>
-<summary><b>Senior Web Developer</b> at Savit Interactive, Aug 2025 to Mar 2026</summary>
-
-- Built REST APIs with JWT login, access control and data validation.
-- Led production support and fixed serious bugs on busy sites.
-- Reviewed code for structure and security.
-
-</details>
-
-<details>
-<summary><b>Sr. Web & Platform Developer</b> at Nexsales, Oct 2024 to Jul 2025</summary>
-
-- Built custom API endpoints and backend services for corporate websites.
-- Tuned databases and looked after backups.
-- Protected sites against brute-force and injection attacks.
-
-</details>
-
-<details>
-<summary><b>Web Developer</b> at Codeworkss, Jan 2022 to Sep 2024</summary>
-
-- Cut initial page load times by more than 20%.
-- Reduced DDoS attacks across 15+ domains with firewall and Cloudflare rules.
-- Maintained more than 50 landing pages and portals.
-
-</details>
-
-## Projects
-
-<a href="https://github.com/Mpadhi2000/vanisutra"><img src="assets/vanisutra.svg" width="100%" alt="Vanisutra: each part of an answer is linked to a book passage, and anything without a source is held back"></a>
-
-**[Vanisutra](https://github.com/Mpadhi2000/vanisutra)** gives guidance on real-life problems from Srila Prabhupada's books, in English, Hindi or Hinglish. The AI runs on your own computer. Built with Next.js, TypeScript, FastAPI, PostgreSQL with pgvector, Ollama and Docker.
-
-<details>
-<summary>See Vanisutra's screens</summary>
-<br>
-<img src="https://raw.githubusercontent.com/Mpadhi2000/vanisutra/HEAD/docs/images/answer.png" width="100%" alt="A Vanisutra answer with numbered references">
-<img src="https://raw.githubusercontent.com/Mpadhi2000/vanisutra/HEAD/docs/images/verse-light.png" width="100%" alt="A full verse open beside the answer">
-</details>
-
-<a href="https://github.com/Mpadhi2000/sudoclip"><img src="assets/sudoclip.svg" width="100%" alt="SudoClip: the best parts of a long video become captioned vertical clips"></a>
-
-**[SudoClip](https://github.com/Mpadhi2000/sudoclip)** turns long videos and live streams into captioned vertical clips, then schedules and posts them. I develop it on top of an existing open-source project. Built with Python, FastAPI, SQLite, ffmpeg and OpenCV.
-
-<details>
-<summary>See SudoClip's screens</summary>
-<br>
-<img src="https://raw.githubusercontent.com/Mpadhi2000/sudoclip/HEAD/docs/clips.jpg" width="100%" alt="Finished clips from one video in SudoClip">
-<img src="https://raw.githubusercontent.com/Mpadhi2000/sudoclip/HEAD/docs/studio.jpg" width="100%" alt="The SudoClip Studio editor">
-</details>
-
-**[OmniRoute for Copilot](https://github.com/Mpadhi2000/omniroute-copilot)** is a VS Code extension that adds models from an OmniRoute server to GitHub Copilot Chat. Built with TypeScript.
-
-## Skills
-
-| Area | What I use |
-|---|---|
-| **Frontend** | React, Next.js, TypeScript, Redux, Tailwind CSS |
-| **Backend** | Node.js, Express, Python, FastAPI, REST APIs, WebSockets |
-| **AI** | RAG, AI agents, tool calling, LangChain, LangGraph, local models |
-| **Data** | PostgreSQL, pgvector, MongoDB, MySQL, Redis |
-| **Cloud** | AWS, Docker, Linux, Nginx, GitHub Actions |
-| **CMS** | WordPress, WooCommerce, PHP |
-
-## Education
-
-**MBA**, Information Technology Management & Marketing<br>
-**BSc**, Information Technology<br>
-**PESTO Fellowship**, Full Stack Development & Product Engineering
-
-I'm available for full-stack and AI roles. **[Email me](mailto:mayankpadhi91@gmail.com)** or message me on **[LinkedIn](https://www.linkedin.com/in/mayank-padhi/)**.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Mpadhi2000&style=flat-square&color=6EE7B7" alt="Profile views" />
+</p>
+<p align="center"><i>⭐ Star what you like · 💬 Let's build something great together</i></p>
